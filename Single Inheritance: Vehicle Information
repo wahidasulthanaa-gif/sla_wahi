@@ -1,0 +1,16 @@
+class vehicle:
+  def __init__(self, brand, model):
+   self.brand = brand
+   self.model = model
+
+class car(vehicle):
+  def __init__(self, brand, model, fuel, seat):
+   super().__init__(brand,model)
+   self.fuel = fuel
+   self.seat = seat
+
+  def display(self):
+    print("Your favourite car is ", self.brand, "under ", self.model, "and its fuel type is ", self.fuel, "has ", self.seat, "seats")
+
+obj = car("Toyato", "i7", "petrol" , "7")
+obj.display()
