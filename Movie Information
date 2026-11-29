@@ -1,0 +1,12 @@
+class movie:
+ def __init__(self, name, director, language, release_year):
+  self.name = name
+  self.director = director
+  self.language = language
+  self.release_year = release_year
+
+ def display(self):
+  print("Movie name is : ", self.name, "taken by ", self.director, "in ", self.language, "released in the year of ", self.release_year)
+
+mov = movie("Leo","Losekh","tamil","2024")
+mov.display()
