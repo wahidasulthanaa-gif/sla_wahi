@@ -8,5 +8,5 @@ class product:
  def display(self):
   print("Your product ID is : ", self.pid, "its brand is ", self.pname, "and has ", self.pquantity, "its price is ", self.pprice)
 
-lap = laptop("Ipad","18","1","100000")
-lap.display()
+pro = product("Ipad","18","1","100000")
+pro.display()
