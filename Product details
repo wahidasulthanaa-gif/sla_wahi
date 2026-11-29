@@ -1,0 +1,12 @@
+class product:
+ def __init__(self, pid, pname, pquantity, pprice):
+  self.pid = pid
+  self.pname = pname
+  self.pquantity = pquantity
+  self.pprice = pprice
+
+ def display(self):
+  print("Your product ID is : ", self.pid, "its brand is ", self.pname, "and has ", self.pquantity, "its price is ", self.pprice)
+
+lap = laptop("Ipad","18","1","100000")
+lap.display()
