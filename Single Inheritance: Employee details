@@ -1,0 +1,16 @@
+class employee:
+  def __init__(self, eid, ename):
+   self.eid = eid
+   self.ename = ename
+
+class salary(employee):
+  def __init__(self, ename, eid, basic, bonus):
+   super().__init__(eid,ename)
+   self.basic = basic
+   self.bonus = bonus
+
+  def display(self):
+    print(self.ename, "'s ID is", self.eid, "and his salary is: ", self.basic + self.bonus)
+
+obj = salary("Wahida", "7887", 15000 , 3000)
+obj.display()
