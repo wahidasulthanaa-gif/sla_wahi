@@ -1,12 +1,12 @@
 class laptop:
-def __init__(self, brand, processor, ram, storage):
-self.brand = brand
-self.processor = processor
-self.ram = ram
-self.storage = storage
+ def __init__(self, brand, processor, ram, storage):
+  self.brand = brand
+  self.processor = processor
+  self.ram = ram
+  self.storage = storage
 
-def display(self):
-print("Your laptop is : ", self.brand, "its comes under ", self.processor, "and its under ", self.ram, "has storage of", self.storage)
+ def display(self):
+  print("Your laptop is : ", self.brand, "its comes under ", self.processor, "and its under ", self.ram, "has storage of", self.storage)
 
 lap = laptop("Dell","i7","16GB","512GB")
 lap.display()
