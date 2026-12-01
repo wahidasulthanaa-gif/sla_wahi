@@ -1,0 +1,43 @@
+class employee:
+  def __init__(self, name):
+    self.Name = name
+
+    def calculate_salary(self):
+      pass
+
+class Permanent_Employee(employee):
+  def __init__(self, Basic, Bonus):
+   self.Basic = Basic
+   self.Bonus = Bonus
+
+  def calculate_salary(self):
+    Result = self.Basic + self.Bonus
+    return Result
+
+class Contract_Employee(employee):
+  def __init__(self, Working_hours, Hourly_rate):
+    
+   self.Working_hours = Working_hours
+   self.Hourly_rate = Hourly_rate
+
+  def calculate_salary(self):
+    Result = self.Working_hours + self.Hourly_rate
+    return Result
+
+class Intern(employee):
+  def __init__(self, Daily_stipend, working_days):
+   self.Daily_stipend = Daily_stipend
+   self.working_days = working_days
+
+  def calculate_salary(self):
+    Result = self.Daily_stipend + self.working_days
+    return Result
+
+E = employee("Wahida")
+PE = Permanent_Employee(10000, 2000)
+CE = Contract_Employee(8, 10)
+IN = Intern(100, 7)
+
+print("Hi", E.Name, "your Permanent_Employee salary is: ", PE.calculate_salary())
+print("Hi", E.Name, "your Contract_Employee salary is: ", CE.calculate_salary())
+print("Hi", E.Name, "your Intern salary is: ", IN.calculate_salary())
