@@ -1,0 +1,11 @@
+import datetime
+
+y = int(input("Birth Year: "))
+m = int(input("Birth Month: "))
+d = int(input("Birth Day: "))
+
+dob = datetime.date(y, m, d)
+age = 2026 - y
+
+print("Your Date of birth is:", dob)
+print("Your age is:", age)
