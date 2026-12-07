@@ -1,0 +1,13 @@
+f = open("notes.txt", "w")
+
+f.write("Hello\nPython\nWelcome\nGood Morning\nThank You")
+
+f.close()
+
+f = open("notes.txt", "r")
+data = f.readlines()
+
+print(data)
+print("Total lines:", len(data))
+
+f.close()
