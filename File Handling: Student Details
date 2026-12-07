@@ -1,0 +1,13 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+course = input("Enter Your course name: ")
+file = open("student.txt", "w")
+file.write("Name: " + name + "\n")
+file.write("Age: " + age + "\n")
+file.write("Course: " + course + "\n")
+file.close()
+
+file = open("student.txt", "r")
+print("Student details")
+print(file.read())
+file.close()
