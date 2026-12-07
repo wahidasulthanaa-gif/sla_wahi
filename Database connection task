@@ -1,0 +1,21 @@
+name = input("Enter employee name: ")
+department = input("Enter department: ")
+salary = input("Enter salary: ")
+
+with open("employees.txt", "w") as file:
+    file.write("Employee Name: " + name + "\n")
+    file.write("Department: " + department + "\n")
+    file.write("Salary: " + salary + "\n")
+
+print("Employee details saved successfully")
+
+with open("employees.txt", "r") as file:
+    print("\nEmployee Records:")
+    print(file.read())
+
+with open("employees.txt", "a") as file:
+    file.write("\nEmployee Name: Kumar\n")
+    file.write("Department: HR\n")
+    file.write("Salary: 25000\n")
+
+print("New employee added successfully")
