@@ -1,0 +1,21 @@
+import matplotlib.pyplot as plt
+
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun']
+sales = [25000, 30000, 22000, 40000, 35000, 50000]
+
+plt.plot(months, sales)
+plt.title("Monthly Sales - Line Chart")
+plt.xlabel("Month")
+plt.ylabel("Sales")
+plt.grid()
+plt.show()
+
+plt.bar(months, sales)
+plt.title("Monthly Sales - Bar Chart")
+plt.xlabel("Month")
+plt.ylabel("Sales")
+plt.grid()
+plt.show()
+
+print("Highest Sales:", max(sales))
+print("Highest Sales Month:", months[sales.index(max(sales))])
