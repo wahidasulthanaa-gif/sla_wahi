@@ -1,0 +1,26 @@
+import pandas as pd
+
+df = pd.read_excel("Products.xlsx")
+
+print("HEAD")
+print(df.head())
+
+print("TAIL")
+print(df.tail())
+
+print("SHAPE")
+print(df.shape)
+
+print("DESCRIBE")
+print(df.describe())
+
+df = df.dropna()
+
+print("DROP")
+print(df.drop("Profit", axis=1))
+
+print("LOC")
+print(df.loc[0:4])
+
+print("ILOC")
+print(df.iloc[0:5])
